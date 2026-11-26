@@ -9,6 +9,8 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 A maintenance mode page your visitors can play.
 
+Plugin page: https://blocklayouts.com/plugins/skyhop-maintenance/
+
 == Description ==
 
 Skyhop Maintenance puts your site into maintenance mode and shows visitors a full-screen, tap-to-fly arcade game while you work. Administrators keep seeing the real site, and search engines get a proper 503 status with a Retry-After header.

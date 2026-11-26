@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name:       Skyhop Maintenance
+ * Plugin URI:        https://blocklayouts.com/plugins/skyhop-maintenance/
  * Description:       A maintenance mode page your visitors can play: a one-tap flying game with six themes, a live countdown and a proper 503 status. Settings → Skyhop Maintenance.
  * Version:           1.0.0
  * Requires at least: 6.0
